@@ -1,0 +1,90 @@
+
+# ==========================================
+# Free Pascal - Cross Platform
+# macOS, Linux and Windows
+# ==========================================
+
+# Executables
+*.exe
+*.app/
+*.out
+
+# Object files
+*.o
+*.or
+*.obj
+
+# Compiled units
+*.ppu
+*.ppl
+*.compiled
+
+# Libraries
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Debug and compiler output
+*.dbg
+*.map
+*.log
+*.rst
+*.rsj
+*.lrt
+*.lrs
+*.res
+
+# Free Pascal IDE (FP IDE)
+fp.ini
+fp.cfg
+fp.dsk
+
+# Lazarus IDE
+*.lps
+lazarus.cfg
+
+# Lazarus generated files
+*.lpi.bak
+*.lfm.bak
+
+# Backup files
+*.bak
+*.backup
+*~
+*.~
+backup/
+
+# Build output directories
+lib/
+units/
+bin/
+build/
+dist/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
